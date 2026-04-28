@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="text-center">📊 Dashboard</h2>
+
+<div class="row text-center mt-4">
+
+<div class="col-md-3">
+<div class="card bg-warning p-3">Total: {{ total }}</div>
+</div>
+
+<div class="col-md-3">
+<div class="card bg-success p-3">Paid: {{ paid }}</div>
+</div>
+
+<div class="col-md-3">
+<div class="card bg-danger p-3">Unpaid: {{ unpaid }}</div>
+</div>
+
+<div class="col-md-3">
+<div class="card bg-info p-3">Total ₹: {{ total_fine }}</div>
+</div>
+
+</div>
+
+{% endblock %}

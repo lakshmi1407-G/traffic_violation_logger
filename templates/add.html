@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card p-4 bg-secondary">
+
+<h2>Add Violation</h2>
+
+<form method="POST">
+<input name="vehicle" class="form-control mb-2" placeholder="Vehicle">
+<input name="type" class="form-control mb-2" placeholder="Type">
+<input name="location" class="form-control mb-2" placeholder="Location">
+<input name="date" type="date" class="form-control mb-2">
+<input name="fine" class="form-control mb-2" placeholder="Fine">
+<button class="btn btn-warning">Add</button>
+</form>
+
+</div>
+
+{% endblock %}
